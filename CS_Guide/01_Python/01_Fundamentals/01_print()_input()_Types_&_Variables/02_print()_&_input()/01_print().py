@@ -4,4 +4,4 @@ print(10)
 print()
 print("Hello")
 
-# The print() function prints a value in the terminal (Line 3 - 5 )
+# The print() function prints a value in the terminal (Line 3 - 5 ).
